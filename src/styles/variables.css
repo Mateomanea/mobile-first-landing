@@ -1,0 +1,21 @@
+@layer tokens {
+  html {
+
+    /* Colores */
+    --color-primary: #1f2933;
+    --color-secondary: #374151;
+    --color-accent: #f97316;
+    --color-bg: #f9fafb;
+    --color-text: #111827;
+
+    /* Tipografía */
+    --font-sans: system-ui, Inter, sans-serif;
+
+    /* Layout */
+    --container-max: 1200px;
+    --section-padding: clamp(3rem, 6vw, 6rem);
+    --gap: 1.5rem;
+    --radius: 0.75rem;
+    
+  }
+}

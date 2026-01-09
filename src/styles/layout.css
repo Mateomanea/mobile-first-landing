@@ -1,0 +1,40 @@
+@layer layout {
+  /* =========================
+     CONTAINERS
+  ========================= */
+
+  .container {
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 2rem);
+  }
+
+  /* =========================
+     SECTIONS
+  ========================= */
+
+  .section {
+    padding-block: clamp(3rem, 8vw, 6rem);
+  }
+
+  /* =========================
+     GRIDS
+  ========================= */
+
+  .grid {
+    display: grid;
+    gap: var(--gap);
+  }
+
+  /* Enhancements desktop */
+  @media (min-width: 768px) {
+    .grid-2 {
+      grid-template-columns: repeat(2, 1fr);
+      align-items: center;
+    }
+
+    .grid-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}

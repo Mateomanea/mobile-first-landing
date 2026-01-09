@@ -1,0 +1,14 @@
+@layer components {
+  .hero {
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  /* Desktop enhancement */
+  @media (min-width: 768px) {
+    .hero {
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+    }
+  }
+}
